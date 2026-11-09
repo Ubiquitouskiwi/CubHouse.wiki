@@ -1,0 +1,1 @@
+This wiki is generated from [docs/guide](https://github.com/Ubiquitouskiwi/CubHouse/tree/main/docs/guide) on `main` (commit [df8ec3e](https://github.com/Ubiquitouskiwi/CubHouse/commit/df8ec3e42754418c56938ae6bdf79f03ad967c65)). Edit the files there: changes made here are overwritten on the next sync.
