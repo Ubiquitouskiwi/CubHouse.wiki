@@ -112,7 +112,7 @@ under their name. The support account cannot see photos, albums or comments, and
 remove it in **Admin**, **Members**.
 
 If there is no support account, whoever runs the server can issue a reset code there. The steps
-are in [the runbook](https://github.com/Ubiquitouskiwi/CubHouse/blob/main/docs/RUNBOOK.md#1b-a-guardian-lost-their-phone-two-step-codes). It is also
+are in [the runbook](https://github.com/Ubiquitouskiwi/CubHouse/blob/beta/docs/RUNBOOK.md#1b-a-guardian-lost-their-phone-two-step-codes). It is also
 recorded in the audit trail.
 
 Avoid this by having two guardians and keeping printed recovery codes somewhere safe.

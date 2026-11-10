@@ -2,8 +2,8 @@
 
 **Who this is for:** anyone who wants to know how Cubhouse keeps the photos and their own
 information safe, in plain words. The technical version is in
-[the security and privacy plan](https://github.com/Ubiquitouskiwi/CubHouse/blob/main/docs/SECURITY_PRIVACY_PLAN.md) and the
-[privacy risk note](https://github.com/Ubiquitouskiwi/CubHouse/blob/main/docs/PRIVACY_RISK_NOTE.md).
+[the security and privacy plan](https://github.com/Ubiquitouskiwi/CubHouse/blob/beta/docs/SECURITY_PRIVACY_PLAN.md) and the
+[privacy risk note](https://github.com/Ubiquitouskiwi/CubHouse/blob/beta/docs/PRIVACY_RISK_NOTE.md).
 
 ## The promise
 
